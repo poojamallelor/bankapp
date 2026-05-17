@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bank App Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>Welcome to My Bank App</h1>
+</header>
+
+<main class="dashboard">
+    <div class="card">
+        <h2>Create Account</h2>
+        <p>Open a new bank account instantly.</p>
+        <button onclick="navigate('create.html')">Go</button>
+    </div>
+
+    <div class="card">
+        <h2>Deposit</h2>
+        <p>Deposit money safely into your account.</p>
+        <button onclick="navigate('deposit.html')">Go</button>
+    </div>
+
+    <div class="card">
+        <h2>Withdraw</h2>
+        <p>Withdraw cash anytime, anywhere.</p>
+        <button onclick="navigate('withdraw.html')">Go</button>
+    </div>
+
+    <div class="card">
+        <h2>Account List</h2>
+        <p>View and manage all accounts.</p>
+        <button onclick="navigate('list.html')">Go</button>
+    </div>
+    <div class="card">
+        <h2>Delete Account </h2>
+        <p>Delete your accounts.</p>
+        <button onclick="navigate('delete.html')">Go</button>
+    </div>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
